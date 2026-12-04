@@ -1,14 +1,10 @@
 # MySeasonalData
 
-An archival portfolio project exploring seasonal patterns in financial time series and their relationship with selected macroeconomic indicators.
-
-Developed as a high-school project in 2023–2024, this repository preserves the original Python scripts, selected data extracts, and generated outputs as a record of the project.
+Python-based project exploring seasonal patterns in financial time series and their relationship with macroeconomic indicators. Developed during high-school in 2023–2024.
 
 ![MySeasonalData terminal](assets/images/msd-terminal.png)
 
 ## Project overview
-
-The prototype includes analysis of historical asset returns by calendar period, monthly and quarterly macroeconomic series, correlation calculations, and JSON outputs intended for a terminal-based interface.
 
 ![Terminal engine](assets/images/terminal-engine.png)
 
