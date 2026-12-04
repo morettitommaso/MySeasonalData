@@ -1,0 +1,96 @@
+{
+    "top_10": [
+        {
+            "name": "Boeing",
+            "ticker": "BA",
+            "value": 6.83,
+            "long": 60.0,
+            "short": 40.0
+        },
+        {
+            "name": "Intel",
+            "ticker": "INTC",
+            "value": 3.85,
+            "long": 90.0,
+            "short": 10.0
+        },
+        {
+            "name": "Automatic Data Processing",
+            "ticker": "ADP",
+            "value": 3.47,
+            "long": 70.0,
+            "short": 30.0
+        },
+        {
+            "name": "Natural Gas",
+            "ticker": "NG=F",
+            "value": 3.23,
+            "long": 80.0,
+            "short": 20.0
+        },
+        {
+            "name": "Palladium",
+            "ticker": "PA=F",
+            "value": 2.85,
+            "long": 50.0,
+            "short": 50.0
+        },
+        {
+            "name": "Russell 2000",
+            "ticker": "^RUT",
+            "value": 2.67,
+            "long": 90.0,
+            "short": 10.0
+        },
+        {
+            "name": "CAC 40",
+            "ticker": "^FCHI",
+            "value": 2.49,
+            "long": 80.0,
+            "short": 20.0
+        },
+        {
+            "name": "DAX",
+            "ticker": "^GDAXI",
+            "value": 2.44,
+            "long": 80.0,
+            "short": 20.0
+        },
+        {
+            "name": "Platinum",
+            "ticker": "PL=F",
+            "value": 1.91,
+            "long": 50.0,
+            "short": 50.0
+        },
+        {
+            "name": "GBP/JPY",
+            "ticker": "gbpjpy=x",
+            "value": 0.83,
+            "long": 70.0,
+            "short": 30.0
+        }
+    ],
+    "max_from_each_asset_class": {
+        "forex": {
+            "name": "GBP/JPY",
+            "ticker": "gbpjpy=x",
+            "value": 0.83
+        },
+        "indicies": {
+            "name": "Russell 2000",
+            "ticker": "^RUT",
+            "value": 2.67
+        },
+        "stocks": {
+            "name": "Boeing",
+            "ticker": "BA",
+            "value": 6.83
+        },
+        "commodities": {
+            "name": "Natural Gas",
+            "ticker": "NG=F",
+            "value": 3.23
+        }
+    }
+}

@@ -1,0 +1,8 @@
+
+/data/market_prices/
+df
+df_dayli
+
+__pycache__/
+*.py[cod]
+.cache/

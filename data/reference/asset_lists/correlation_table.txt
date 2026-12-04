@@ -1,0 +1,15 @@
+^GSPC
+^DJI
+^NDX
+^GDAXI
+^FTSE
+eurusd=x
+gbpusd=x
+gbpjpy=x
+usdchf=x
+audcad=x
+GC=F
+CL=F
+NG=F
+^TNX
+^VIX
